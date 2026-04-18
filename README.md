@@ -1,16 +1,66 @@
-## Hi there 👋
+# Hi, I'm ViquinhoDev
 
-<!--
-**laboratorio-bioinformatica/laboratorio-bioinformatica** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Developer focused on programming, experiments, and creative web projects.
 
-Here are some ideas to get you started:
+I enjoy building interactive applications, visual simulations, and tools using modern web technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+# Languages & Technologies
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+
+### Programming Languages
+
+* Python
+* JavaScript
+* HTML
+* CSS
+* Java
+* Lua
+
+### Web Technologies
+
+* HTML5 Canvas
+* DOM Manipulation
+* Responsive Design
+
+### Tools
+
+* Git
+* GitHub
+* VS Code
+* Codepen
+
+---
+
+# What I Like to Build
+
+* Interactive web simulations
+* Browser-based games
+* UI experiments
+* Creative coding projects
+* JavaScript tools
+
+---
+
+# Current Focus
+
+* Improving JavaScript projects
+* Creating browser games
+* Learning more about graphics and animations
+
+---
+
+# Contact
+
+* GitHub: [https://github.com/ViquinhoDev](https://github.com/ViquinhoDev)
+* Page: [ViquinhoDev.github.io](ViquinhoDev.github.io)
+* Codepen: [Codepen.io/ViquinhoDev](https://codepen.io/ViquinhoDev)
+
+:accessibility: :basecamp: :bowtie: :electron: :finnadie: :goberserk: :hurtrealbad: :octocat: :rage2: :rage4: :suspect: :atom: :basecampy: :dependabot: :feelsgood: :fishsticks: :godmode: :neckbeard: :rage1: :rage3: :shipit: :trollface: :copilot:
