@@ -1,66 +1,65 @@
-# Hi, I'm ViquinhoDev
+# Laboratório de Bioinformática (LaBio)
 
-Developer focused on programming, experiments, and creative web projects.
+## Grupo de Pesquisa em Genômica – UDESC/CERES
 
-I enjoy building interactive applications, visual simulations, and tools using modern web technologies.
+O **Grupo de Pesquisa em Genômica** é formado por pesquisadores associados ao **Laboratório de Bioinformática (LaBio)** da **UDESC/CERES**. Atuamos de forma integrada na pesquisa, ensino e inovação, com foco na formação de recursos humanos e na produção de ciência de alto impacto.
 
----
+Estamos sempre à procura de **cientistas excepcionais e dedicados**, mantendo um equilíbrio entre a formação de **alunos de graduação**, **pós-graduação** e **pesquisadores de pós-doutorado**. Se você está concluindo seu doutorado e busca uma posição de **pós-doutorado**, convidamos você a iniciar uma conversa conosco.
 
-# Languages & Technologies
+Acreditamos que equipes **diversificadas** produzem melhores resultados. Por isso, valorizamos a sinergia entre diferentes experiências e interesses científicos.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=java&logoColor=white)
+Nossa infraestrutura permite a realização de **experimentos em biologia molecular** e análises computacionais avançadas, com **colaborações nacionais e internacionais**.
 
-### Programming Languages
-
-* Python
-* JavaScript
-* HTML
-* CSS
-* Java
-* Lua
-
-### Web Technologies
-
-* HTML5 Canvas
-* DOM Manipulation
-* Responsive Design
-
-### Tools
-
-* Git
-* GitHub
-* VS Code
-* Codepen
+Nossa missão é **formar profissionais altamente qualificados e motivados**, por meio da busca constante da excelência, em um ambiente colaborativo e agradável, produzindo ciência relevante para a sociedade.
 
 ---
 
-# What I Like to Build
+## LaBio
 
-* Interactive web simulations
-* Browser-based games
-* UI experiments
-* Creative coding projects
-* JavaScript tools
+O Laboratório de Bioinformática (LaBio) é um ambiente multidisciplinar dedicado ao desenvolvimento e aplicação de métodos computacionais em problemas biológicos complexos.
 
 ---
 
-# Current Focus
+## Linhas de Pesquisa
 
-* Improving JavaScript projects
-* Creating browser games
-* Learning more about graphics and animations
+* Genômica e pós-genômica
+* Bioinformática aplicada à biologia molecular
+* Análise de dados ômicos
+* Evolução e diversidade genética
+* Desenvolvimento de pipelines e ferramentas computacionais
 
 ---
 
-# Contact
+## Projetos
 
-* GitHub: [https://github.com/ViquinhoDev](https://github.com/ViquinhoDev)
-* Page: [ViquinhoDev.github.io](ViquinhoDev.github.io)
-* Codepen: [Codepen.io/ViquinhoDev](https://codepen.io/ViquinhoDev)
+O grupo desenvolve projetos financiados por agências de fomento, em colaboração com instituições nacionais e internacionais, abordando questões relevantes em ciência básica e aplicada.
 
-:accessibility: :basecamp: :bowtie: :electron: :finnadie: :goberserk: :hurtrealbad: :octocat: :rage2: :rage4: :suspect: :atom: :basecampy: :dependabot: :feelsgood: :fishsticks: :godmode: :neckbeard: :rage1: :rage3: :shipit: :trollface: :copilot:
+---
+
+## Publicações
+
+Nossos resultados são publicados em periódicos científicos de impacto e apresentados em congressos nacionais e internacionais.
+
+---
+
+## Pós-Graduação
+
+O LaBio atua na formação de alunos de **mestrado**, **doutorado** e **pós-doutorado**, oferecendo orientação qualificada e ambiente propício ao desenvolvimento científico.
+
+---
+
+## Equipe
+
+A equipe é composta por docentes, pesquisadores, pós-doutorandos, doutorandos, mestrandos e alunos de graduação, atuando de forma colaborativa.
+
+---
+
+## Diretório do Grupo de Pesquisa CNPq
+
+O grupo está registrado no **Diretório dos Grupos de Pesquisa do CNPq**, garantindo transparência e reconhecimento institucional.
+
+---
+
+## Contato
+
+Para mais informações, oportunidades de colaboração ou interesse em integrar o grupo, entre em contato conosco.
